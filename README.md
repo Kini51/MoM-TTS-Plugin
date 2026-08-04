@@ -12,7 +12,7 @@ All voice lines are pre-baked and distributed as packaged audio files.
 * TTS-style voice playback for in-game text events
 * Pre-rendered audio files for supported official scenarios
 * Language-based audio package structure
-* Packed audio files instead of loose WAV files
+* Packed audio files
 * BepInEx-based plugin for the Windows PC version
 
 ## Current Language Support
@@ -20,10 +20,7 @@ All voice lines are pre-baked and distributed as packaged audio files.
 Currently available:
 
 * German (`_de`)
-
-Planned:
-
-* English (`_en`) is planned to follow later, most likely around Q4 2026.
+* English (`_en`)
 
 Other languages are currently not planned. If active development of this project stops at some point, the source code and/or required project information may be made available so that others can continue the work or add additional languages.
 
@@ -39,9 +36,9 @@ The plugin is made for the official app and the official scenarios/adventures. I
 
 ## Valkyrie Mod Support
 
-Support for the **Valkyrie** mod/tool may be investigated in the future.
+A TTS version for the **Valkyrie** mod/tool is currently not planned.
 
-At the moment, there is no guarantee that this plugin will work with Valkyrie or that Valkyrie support will be added.
+This plugin is designed for the official Mansions of Madness PC application and is not guaranteed to work with Valkyrie.
 
 ## How to Use
 
@@ -128,3 +125,5 @@ It is not affiliated with, endorsed by, sponsored by, or approved by Fantasy Fli
 Mansions of Madness and all related names, scenarios, texts, trademarks, and assets belong to their respective owners.
 
 This plugin requires the official PC application to be useful and does not replace the original game.
+
+Due to the way some in-game texts are structured, certain spoken lines may sound slightly awkward or less natural. This is especially noticeable in the English version with terms such as "right" and "left". Some texts use placeholders and must therefore be assembled from multiple separate audio files during playback.
