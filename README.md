@@ -17,6 +17,7 @@ This project does **not** generate speech in real time. All voice lines are pre-
 * Windows support
 * macOS support through an Apple-Silicon workaround
 * Experimental Linux/Proton support
+* Experimental Voice changer e.g. change Voice-Speed, hall etc. (Press F8)
 
 ## Current Language Support
 
