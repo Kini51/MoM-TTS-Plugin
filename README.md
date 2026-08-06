@@ -77,10 +77,12 @@ Thankfully, this one is easy:
 
 Do **not** use the Windows x64 package or BepInEx 6.
 
+## macOS Apple-Silicon Installation
+
+You can actually just follow the official BepInEx guide, since the TTS plugin has nothing to do with it. Nevertheless, I am writing a guide based on a method that has been proven to work.
+
 <details>
 <summary><strong>macOS on Apple Silicon — Oh boy... okay, here we go.</strong></summary>
-
-## macOS Apple-Silicon Installation
 
 This setup was successfully tested on an Apple-Silicon Mac using:
 
