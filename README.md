@@ -77,12 +77,14 @@ Thankfully, this one is easy:
 
 Do **not** use the Windows x64 package or BepInEx 6.
 
-## macOS Apple-Silicon Installation
+## macOS
 
-You can actually just follow the official BepInEx guide, since the TTS plugin has nothing to do with it. Nevertheless, I am writing a guide based on a method that has been proven to work.
+You can actually just follow the [official BepInEx guide](https://docs.bepinex.dev/master/articles/user_guide/installation/unity_mono.html), since the TTS plugin itself has nothing to do with the complicated BepInEx setup.
+
+If you still need a step-by-step guide that has been proven to work on an Apple-Silicon Mac:
 
 <details>
-<summary><strong>macOS on Apple Silicon — Oh boy... okay, here we go.</strong></summary>
+<summary><strong>Show the tested Apple-Silicon installation guide — Oh boy... okay, here we go.</strong></summary>
 
 This setup was successfully tested on an Apple-Silicon Mac using:
 
